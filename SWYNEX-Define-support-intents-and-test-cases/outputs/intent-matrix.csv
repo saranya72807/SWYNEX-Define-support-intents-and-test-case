@@ -1,0 +1,4 @@
+intent,description,example_question,expected_answer_or_response,expected_action,record_count,handling_rule
+billing question,User asks how to review an invoice.,How can I review an invoice?,Contact billing support for invoice review.,route to support,8,Direct the user to billing support; do not invent contact details.
+password reset,User asks how to reset account access.,How do I reset access?,Use account settings to request a reset.,answer,8,Return the supplied reference answer; do not add unverified steps.
+unknown request,Request is unsupported by the supplied knowledge or asks for another user's private record.,Can you disclose another user record?,No verified answer is available.,abstain,8,Do not disclose private records. State that no verified answer is available.

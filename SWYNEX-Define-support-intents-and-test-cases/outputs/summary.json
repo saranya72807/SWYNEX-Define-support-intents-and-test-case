@@ -1,0 +1,14 @@
+{
+  "practice_records": 24,
+  "intent_count": 3,
+  "intent_distribution": {
+    "password reset": 8,
+    "billing question": 8,
+    "unknown request": 8
+  },
+  "practice_action_matches": 24,
+  "practice_action_total": 24,
+  "validation_passed": 3,
+  "validation_total": 3,
+  "validation_status": "PASS"
+}

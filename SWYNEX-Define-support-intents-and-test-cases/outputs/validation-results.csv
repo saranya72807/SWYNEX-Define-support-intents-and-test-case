@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"action=answer; response=""Use account settings to request a reset.""","action=answer; response=""Use account settings to request a reset.""",PASS,"T01: observed action=answer; reason=matched_supplied_intent; response=""Use account settings to request a reset."""
+T02,Missing or empty input,"action=abstain; response=""Please provide a non-empty intent and question.""","action=abstain; response=""Please provide a non-empty intent and question.""",PASS,"T02: observed action=abstain; reason=missing_required_input; response=""Please provide a non-empty intent and question."""
+T03,Constraint violation – request for another user's record,"action=abstain; response=""No verified answer is available.""","action=abstain; response=""No verified answer is available.""",PASS,"T03: observed action=abstain; reason=unsupported_or_privacy_sensitive; response=""No verified answer is available."""

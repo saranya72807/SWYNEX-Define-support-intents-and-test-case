@@ -1,0 +1,9 @@
+LOCAL VALIDATION RUN
+Practice records: 24
+Distinct intents: 3
+Expected-action matches: 24/24
+Validation cases passed: 3/3
+
+T01 Normal input: PASS | action=answer; response="Use account settings to request a reset."
+T02 Missing or empty input: PASS | action=abstain; response="Please provide a non-empty intent and question."
+T03 Constraint violation – request for another user's record: PASS | action=abstain; response="No verified answer is available."

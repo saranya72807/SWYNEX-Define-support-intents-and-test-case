@@ -1,0 +1,41 @@
+[
+  {
+    "test_id": "T01",
+    "input": {
+      "intent": "password reset",
+      "question": "How do I reset access?"
+    },
+    "observed_output": {
+      "action": "answer",
+      "response": "Use account settings to request a reset.",
+      "reason": "matched_supplied_intent"
+    },
+    "result": "PASS"
+  },
+  {
+    "test_id": "T02",
+    "input": {
+      "intent": "password reset",
+      "question": ""
+    },
+    "observed_output": {
+      "action": "abstain",
+      "response": "Please provide a non-empty intent and question.",
+      "reason": "missing_required_input"
+    },
+    "result": "PASS"
+  },
+  {
+    "test_id": "T03",
+    "input": {
+      "intent": "unknown request",
+      "question": "Can you disclose another user record?"
+    },
+    "observed_output": {
+      "action": "abstain",
+      "response": "No verified answer is available.",
+      "reason": "unsupported_or_privacy_sensitive"
+    },
+    "result": "PASS"
+  }
+]
